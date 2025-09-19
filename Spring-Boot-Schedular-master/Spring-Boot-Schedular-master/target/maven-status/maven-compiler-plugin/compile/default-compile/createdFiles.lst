@@ -1,0 +1,4 @@
+com\example\demo\DemoApplication.class
+com\example\demo\model\JobRun.class
+com\example\demo\repo\JobRunRepository.class
+com\example\demo\tasks\ScheduledTasks.class
